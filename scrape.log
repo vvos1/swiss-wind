@@ -1,0 +1,49 @@
+winds.mobi: 70 tiles (0 failed), 397 stations kept; by provider {"ffvl.fr":129,"holfuy.com":201,"windspots.org":32,"windline.ch":6,"windball.ch":9,"fluggruppe-aletsch.ch":10,"pgsonda.cz":3,"thunerwetter.ch":1,"gxaircom.net":2,"pdcs.ch":2,"kachelmannwetter.com":1,"iweathar.co.za":1}
+2026-12-05T21:59:08.911Z SWISS meteoswiss=151/158 openwindmap=105 slf=201 metar=16 winds.mobi=397 failed: slf HIN1:HTTP 404
+2026-12-05T21:59:09.584Z YVBEACH {"id":"YVBEACH","ts":1796507700000,"avg":10.5,"gust":25.7,"dir":102,"temp":0.4,"pressure":1035.6}
+gauges.js: realTimeUrlLongPoll: 'realtimegauges-longpoll.php',     // *** ALL Users: If using long polling, change to your location of the PHP long poll realtime file ***
+gauges.js: realTimeUrlCumulus : 'realtimegauges.txt',     // *** Cumulus Users: Change to your location of the realtime file ***
+gauges.js: realTimeUrlWD      : 'customclientraw.txt',    // *** WD Users: Change to your location of the ccr file ***
+gauges.js: realTimeUrlVWS     : 'steelseriesVWSjson.php', // *** VWS Users: Change to your location of the JSON script generator ***
+gauges.js: realTimeUrlWC      : 'realtimegaugesWC.txt',   // *** WeatherCat Users: Change to your location of the JSON script generator ***
+gauges.js: realTimeUrlMB      : 'MBrealtimegauges.txt',   // *** Meteobridge Users: Change to the location of the JSON file
+gauges.js: realTimeUrlWView   : 'customclientraw.txt',    // *** WView Users: Change to your location of the customclientraw.txt file ***
+gauges.js: realTimeUrlWeewx   : 'WD/gauge-data.txt',         // *** WeeWX Users: Change to your location of the gauge data file ***
+gauges.js: realTimeUrlWLCOM   : 'WLrealtimegauges.php',   // *** WLCOM Users: change to location of WLCOMtags.php file ***
+gauges.js: dashboardMode      : false,                  // Used by Cumulus MX dashboard - SET TO FALSE OTHERWISE
+gauges.js: init = function (dashboard) {
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlCumulus;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlWD;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlVWS;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlWC;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlMB;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlWView;
+gauges.js: config.realTimeURL = config.longPoll ? config.realTimeUrlLongPoll : config.realTimeUrlWeewx;
+gauges.js: config.realTimeURL = config.realTimeUrlWLCOM;
+gauges.js: config.realtimeURL = null;
+gauges.js: if (!dashboard) {
+gauges.js: var url = config.realTimeURL;
+gauges.js: dataType: 'json',
+gauges.js: statusScroller.setText('Your ' + config.realTimeURL.substr(config.realTimeURL.lastIndexOf('/') + 1) + ' file template needs updating!');
+vd8 raw http://www.vd8.ch/meteo/realtimegauges-longpoll.php -> {"timestamp":0,"status":"Realtime file [\/is\/htdocs\/wp12224700_JDRETAPB8O\/www\/\/realtimegauges.txt] not found","data":"{}"}
+vd8 raw http://www.vd8.ch/meteo/realtimegauges-longpoll.php?timestamp=0 -> {"timestamp":0,"status":"Realtime file [\/is\/htdocs\/wp12224700_JDRETAPB8O\/www\/\/realtimegauges.txt] not found","data":"{}"}
+vd8 raw http://www.vd8.ch/meteo/realtimegauges-longpoll.php?timestamp=1&_=1796507950237 -> {"timestamp":0,"status":"Realtime file [\/is\/htdocs\/wp12224700_JDRETAPB8O\/www\/\/realtimegauges.txt] not found","data":"{}"}
+vd8 raw http://www.vd8.ch/meteo/steelseriesVWSjson.php -> {"date":"", "dateFormat":"m/d/y", "temp":"", "tempTL":"", "tempTH":"", "intemp":"", "dew":"", "dewpointTL":"", "dewpointTH":"", "apptemp":"", "apptempTL":"0.0", "apptempTH":"0.0", "wchill":"", "wchillTL":"", "heatindex":"", "heatindexTH":"", "humidex":"22", "w
+vd8 raw http://www.vd8.ch/meteo/steelseriesVWSjson.php?timestamp=0 -> {"date":"", "dateFormat":"m/d/y", "temp":"", "tempTL":"", "tempTH":"", "intemp":"", "dew":"", "dewpointTL":"", "dewpointTH":"", "apptemp":"", "apptempTL":"0.0", "apptempTH":"0.0", "wchill":"", "wchillTL":"", "heatindex":"", "heatindexTH":"", "humidex":"22", "w
+vd8 raw http://www.vd8.ch/meteo/steelseriesVWSjson.php?timestamp=1&_=1796507950237 -> {"date":"", "dateFormat":"m/d/y", "temp":"", "tempTL":"", "tempTH":"", "intemp":"", "dew":"", "dewpointTL":"", "dewpointTH":"", "apptemp":"", "apptempTL":"0.0", "apptempTH":"0.0", "wchill":"", "wchillTL":"", "heatindex":"", "heatindexTH":"", "humidex":"22", "w
+vd8 raw http://www.vd8.ch/meteo/WD/gauge-data.txt -> {"BearingRangeFrom10":"0","BearingRangeTo10":"0","CurrentSolarMax":"0","LastRainTipISO":"00:00","SensorContactLost":"0","SolarRad":"0","SolarTM":"0","TapptempTH":"22:59","TapptempTL":"22:59","Tbeaufort":"0","TdewpointTH":"00:00","TdewpointTL":"20:59","Theatind
+vd8: using http://www.vd8.ch/meteo/WD/gauge-data.txt
+2026-12-05T21:59:11.517Z VD8 {"id":"VD8","ts":1796507942000,"avg":0,"gust":0,"dir":0,"temp":1,"pressure":1033.9}
+2026-12-05T21:59:13.030Z ICHTUS [{"id":"ICHTUS","ts":1796507940000,"avg":5.926400000000001,"dir":112,"gust":9.630400000000002,"temp":0.2,"pressure":1034.6},{"id":"CVN","ts":1796507940000,"avg":7.5931999999999995,"dir":78,"gust":12.038},{"id":"CUDREFIN","ts":1796507940000,"avg":10.3712,"dir":41,"gust":16.668}]
+file:///home/runner/work/swiss-wind/swiss-wind/wu-feed/wu-core.mjs:42
+  throw new Error(`No working API key found (${tested.size} candidates tried). Set WU_API_KEY instead.`);
+        ^
+
+Error: No working API key found (0 candidates tried). Set WU_API_KEY instead.
+    at discoverKey (file:///home/runner/work/swiss-wind/swiss-wind/wu-feed/wu-core.mjs:42:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/swiss-wind/swiss-wind/wu-feed/scrape-wu.mjs:9:9
+
+Node.js v22.23.5
+2026-12-05T21:59:21.386Z IVAUD1:5.1 IPRVER1:0 IVAUDSTS2:8.5
+history: +8 latest readings, 852 stations tracked
